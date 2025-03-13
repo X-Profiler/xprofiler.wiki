@@ -38,6 +38,14 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
 glibc 版本
 
 ```bash
+ldd --version
+ldd (GNU libc) 2.28
+Copyright (C) 2018 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+Written by Roland McGrath and Ulrich Drepper.
+
+
 strings /lib64/libc.so.6 | grep GLIBC_
 
 GLIBC_2.17
