@@ -18,4 +18,11 @@ Linux 06126bc6526e 6.12.15-orbstack-00304-gd0ddcf70447d #60 SMP Tue Feb 18 19:55
 
 ```bash
 docker run --platform=linux/arm64 -dit --name my_centos8_arm64 centos:centos8
+
+docker exec -it my_centos8_arm64 bash
+
+# change yum source https://www.cnblogs.com/BlueSky2021/articles/17790478.html
+# install tools
+yum install git -y
 ```
+
