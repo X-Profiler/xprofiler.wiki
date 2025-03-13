@@ -23,7 +23,7 @@ docker exec -it my_centos8_arm64 bash
 
 # change yum source https://www.cnblogs.com/BlueSky2021/articles/17790478.html
 # install tools
-yum install python3 gcc-c++ make python3-pip git -y
+yum install python38 gcc-c++ make python38-pip git -y
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
 
