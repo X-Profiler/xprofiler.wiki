@@ -2,4 +2,20 @@ Welcome to the xprofiler wiki!
 
 ## 构建镜像
 
+### x64
+
 https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
+
+### arm64
+
+```bash
+docker pull --platform=linux/arm64 centos:centos8
+docker run --platform=linux/arm64 -it centos:centos8 bash
+
+[root@06126bc6526e /]# uname -a
+Linux 06126bc6526e 6.12.15-orbstack-00304-gd0ddcf70447d #60 SMP Tue Feb 18 19:55:47 UTC 2025 aarch64 aarch64 aarch64 GNU/Linux
+```
+
+```bash
+docker run --platform=linux/arm64 -dit --name my_centos8_arm64 centos:centos8
+```
