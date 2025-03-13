@@ -35,6 +35,22 @@ yum install python38 gcc-c++ make python38-pip git -y
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
 ```
 
+glibc 版本
+
+```bash
+strings /lib64/libc.so.6 | grep GLIBC_
+
+GLIBC_2.17
+GLIBC_2.18
+GLIBC_2.22
+GLIBC_2.23
+GLIBC_2.24
+GLIBC_2.25
+GLIBC_2.26
+GLIBC_2.27
+GLIBC_2.28
+```
+
 ## 参考
 
 - Node.js 官方工具链 https://github.com/nodejs/node/blob/main/BUILDING.md#official-binary-platforms-and-toolchains
