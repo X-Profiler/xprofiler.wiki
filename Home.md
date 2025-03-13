@@ -2,11 +2,13 @@ Welcome to the xprofiler wiki!
 
 ## 构建镜像
 
-### x64
+### Linux
+
+#### x64
 
 https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
 
-### arm64
+#### arm64
 
 https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags
 
