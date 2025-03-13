@@ -33,6 +33,12 @@ docker exec -it my_centos8_arm64 bash
 yum install python38 gcc-c++ make python38-pip git -y
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
-
 ```
+
+## 参考
+
+- Node.js 官方工具链 https://github.com/nodejs/node/blob/main/BUILDING.md#official-binary-platforms-and-toolchains
+
+
+
 
