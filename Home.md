@@ -8,6 +8,8 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
 
 ### arm64
 
+https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags
+
 ```bash
 docker pull --platform=linux/arm64 centos:centos8
 docker run --platform=linux/arm64 -it centos:centos8 bash
