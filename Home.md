@@ -12,6 +12,9 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
 
 https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags
 
+
+##### 下面是镜像构建记录以备忘
+
 ```bash
 docker pull --platform=linux/arm64 centos:centos8
 docker run --platform=linux/arm64 -it centos:centos8 bash
