@@ -59,6 +59,15 @@ GLIBC_2.27
 GLIBC_2.28
 ```
 
+### Windows
+
+#### 阿里云无影镜像
+
+Windows 2022，镜像分享码：31704693
+
+![image](https://github.com/user-attachments/assets/3baacbe8-f779-41f0-82e2-5a498cb160d8)
+
+
 ## 参考
 
 - Node.js 官方工具链 https://github.com/nodejs/node/blob/main/BUILDING.md#official-binary-platforms-and-toolchains
