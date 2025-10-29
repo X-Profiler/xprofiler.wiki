@@ -18,7 +18,7 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags
 
 ```bash
 yum install -y devtoolset-11-gcc devtoolset-11-gcc-c++ make
-scl enable gcc-toolset-11 sh
+scl enable gcc-toolset-11 bash
 g++ --version
 ```
 
