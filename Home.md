@@ -11,6 +11,7 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
 #### arm64
 
 ~~https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags~~
+
 https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64-nodejs24/tags
 
 #### Node.js >=24
