@@ -19,7 +19,7 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64-nodejs24/tags
 需要 g++11
 
 ```bash
-yum install -y devtoolset-11-gcc devtoolset-11-gcc-c++ make
+yum install -y gcc-toolset-11 gcc-toolset-11-gcc-c++ make
 scl enable gcc-toolset-11 bash
 g++ --version
 ```
