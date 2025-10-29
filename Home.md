@@ -6,7 +6,9 @@ Welcome to the xprofiler wiki!
 
 #### x64
 
-https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
+~~https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags~~
+
+https://hub.docker.com/r/fengmk2/xprofiler-centos8-nodejs24/tags
 
 #### arm64
 
