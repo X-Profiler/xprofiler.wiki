@@ -12,6 +12,15 @@ https://hub.docker.com/r/fengmk2/xprofiler-centos8/tags
 
 https://hub.docker.com/r/fengmk2/xprofiler-centos8-arm64/tags
 
+#### Node.js >=24
+
+需要 g++11
+
+```bash
+yum install -y devtoolset-11-gcc devtoolset-11-gcc-c++ make
+scl enable devtoolset-11 bash
+g++ --version
+```
 
 ##### 下面是镜像构建记录以备忘
 
