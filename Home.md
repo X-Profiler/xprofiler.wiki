@@ -29,6 +29,12 @@ docker run --platform=linux/arm64 -dit --name my_centos8_arm64 centos:centos8
 docker exec -it my_centos8_arm64 bash
 
 # change yum source https://www.cnblogs.com/BlueSky2021/articles/17790478.html
+cd /etc/yum.repos.d/
+mkdir backup && mv *repo backup/
+curl https://mirrors.aliyun.com/repo/Centos-vault-8.5.2111.repo -o /etc/yum.repos.d/CentOS-Base.repo
+yum clean all && yum makecache
+yum repolist all
+
 # install tools
 yum install python38 gcc-c++ make python38-pip git -y
 
