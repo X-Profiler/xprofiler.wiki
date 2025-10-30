@@ -26,7 +26,7 @@ scl enable gcc-toolset-11 bash
 g++ --version
 ```
 
-##### 下面是镜像构建记录以备忘
+#### 下面是镜像构建记录以备忘
 
 ```bash
 docker pull --platform=linux/arm64 centos:centos8
