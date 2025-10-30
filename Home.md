@@ -84,7 +84,7 @@ GLIBC_2.28
 
 Windows 2022，镜像分享码：98909708 ~~31704693~~
 
-<img width="902" height="714" alt="image" src="https://github.com/user-attachments/assets/8dd421b9-a3e7-4823-b352-a31ad326c74f" />
+<img width="600" height="500" alt="image" src="https://github.com/user-attachments/assets/8dd421b9-a3e7-4823-b352-a31ad326c74f" />
 
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/7fe05be7-060e-47cb-86de-276db2778606" />
 
