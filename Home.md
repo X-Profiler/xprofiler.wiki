@@ -52,6 +52,11 @@ yum repolist all
 yum install python38 gcc-c++ make python38-pip git -y
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.2/install.sh | bash
+
+yum install -y gcc-toolset-11 gcc-toolset-11-gcc-c++ make
+scl enable gcc-toolset-11 bash
+g++ --version
+
 ```
 
 glibc 版本
