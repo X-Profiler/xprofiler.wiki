@@ -82,9 +82,10 @@ GLIBC_2.28
 
 #### 阿里云无影镜像
 
-Windows 2022，镜像分享码：31704693
+Windows 2022，镜像分享码：98909708 ~~31704693~~
 
-![image](https://github.com/user-attachments/assets/3baacbe8-f779-41f0-82e2-5a498cb160d8)
+<img width="902" height="714" alt="image" src="https://github.com/user-attachments/assets/8dd421b9-a3e7-4823-b352-a31ad326c74f" />
+
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/7fe05be7-060e-47cb-86de-276db2778606" />
 
 
